@@ -203,10 +203,14 @@ export const servicesTeaser = {
  * to reality'; we asked, and the answer was 'Switzerland, Europe, the Middle
  * East, the Americas and Asia' — the draft list confirmed as the real one.
  *
- * The only change to their words is punctuation: their single sentence ended
- * '...quality and independence; none pays us for introductions.' The clause
- * after the semicolon is the heading, because a band of this size needs a
- * real h2 and the brief supplies no other candidate.
+ * Their single sentence ended '...quality and independence; none pays us for
+ * introductions.' The clause up to the semicolon is the heading, because a
+ * band of this size needs a real h2 and the brief supplies no other candidate.
+ *
+ * The trailing clause, 'None pays us for introductions.', carried the rest of
+ * that sentence into the body. The client asked for it to be dropped on
+ * 16 Nov, so the body now ends at the region list. Left recorded here because
+ * the sentence above is their wording, and the omission is deliberate.
  */
 export const network = {
   eyebrow: 'Our Network',
@@ -214,7 +218,7 @@ export const network = {
   body:
     'We work with a carefully selected network of private banks, law firms, tax advisers, ' +
     'trust companies, real-estate advisers and private-equity firms in Switzerland, Europe, ' +
-    'the Middle East, the Americas and Asia. None pays us for introductions.',
+    'the Middle East, the Americas and Asia.',
   /* The brief's 'Partners link only, no photos (photos and bios stay on the
      Partners page)'. This is that link, and Home carries no portrait. */
   link: { label: 'Meet the partners', to: '/partners' },
